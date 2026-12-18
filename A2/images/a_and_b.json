@@ -1,0 +1,29 @@
+{
+  "case": "a_and_b",
+  "parameters": {
+    "start_point": [
+      0.0,
+      0.0
+    ],
+    "angle": 90.0,
+    "length": 40.0,
+    "max_depth": 5,
+    "seed": 26,
+    "influence_a_on": true,
+    "influence_b_on": true,
+    "angle_change": 25.0,
+    "length_scale": 0.7,
+    "angle_jitter": 0.0,
+    "min_length": 1.0,
+    "influence_a_strength": 1.0,
+    "influence_a_radius": 120.0
+  },
+  "scene_wkt": {
+    "floor_line": "LINESTRING (-140 0, 140 0)",
+    "roof_line": "LINESTRING (-140 100, 140 100)",
+    "roof_supports": "MULTIPOINT (-40 100, 0 100, 40 100)",
+    "doorway_clearance": "POLYGON ((55 0, 55 90, 25 90, 25 0, 55 0))"
+  },
+  "segments": 41,
+  "status": "Completed case 'a_and_b' (A=True, B=True)."
+}
