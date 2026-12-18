@@ -47,5 +47,5 @@ I used Claude (Anthropic) in all four assignments and GitHub Copilot autocomplet
 Claude (model Claude Opus 5.5) also assembled this portfolio on 19 December 2026, as an agent on my PC. It copied my reports, code and figures from the four assignment repositories, set up the site, and wrote the text on this page from my reports. It made these changes to the reports:
 
 - **A1:** corrected two sentences about the commit history.
-- **A3:** added a download link for the Grasshopper file, and made the table of every pass show on the website.
-- **A4:** added a download link for the Grasshopper file.
+- **A3:** added a download link for the Grasshopper file, made the table of every pass show on the website, and fixed the reference links.
+- **A4:** added a download link for the Grasshopper file, and fixed the reference links.

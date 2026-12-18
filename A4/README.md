@@ -329,10 +329,10 @@ The project also shows:
 
 ## References and AI Acknowledgments
 
-- RhinoCommon API: https://developer.rhino3d.com/api/rhinocommon/
-- RhinoScriptSyntax reference: https://developer.rhino3d.com/api/rhinoscriptsyntax/
-- NumPy documentation: https://numpy.org/doc/stable/
-- Python tutorial on classes: https://docs.python.org/3/tutorial/classes.html
+- RhinoCommon API: <https://developer.rhino3d.com/api/rhinocommon/>
+- RhinoScriptSyntax reference: <https://developer.rhino3d.com/api/RhinoScriptSyntax/>
+- NumPy documentation: <https://numpy.org/doc/stable/>
+- Python tutorial on classes: <https://docs.python.org/3/tutorial/classes.html>
 - My Assignment 2 (recursive branching and attraction) and Assignment 3 (heightmap and panels)
 - Assignment brief: [BRIEF.md](BRIEF.md)
 - Claude (Anthropic), used for the approach, review, settings, images and writing. See the record below

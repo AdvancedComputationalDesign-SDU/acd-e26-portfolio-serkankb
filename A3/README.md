@@ -246,7 +246,7 @@ The order below is read from the quad counts and the checkpoint images. Every ne
 
 ## References
 
-- RhinoScriptSyntax reference: https://developer.rhino3d.com/api/rhinoscriptsyntax/
-- Grasshopper Python scripting guide: https://developer.rhino3d.com/guides/scripting/scripting-gh-python/
-- NumPy documentation (`linspace`, `meshgrid`): https://numpy.org/doc/stable/
+- RhinoScriptSyntax reference: <https://developer.rhino3d.com/api/RhinoScriptSyntax/>
+- Grasshopper Python scripting guide: <https://developer.rhino3d.com/guides/scripting/scripting-gh-python/>
+- NumPy documentation (`linspace`, `meshgrid`): <https://numpy.org/doc/stable/>
 - Assignment brief: [BRIEF.md](BRIEF.md)
